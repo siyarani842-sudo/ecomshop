@@ -1,0 +1,160 @@
+!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product — LUMEN</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+    <div class="announce">
+        <div class="announce-track">
+            <span>✦ Free shipping on orders over $75</span><span>✦ 30-day returns</span>
+            <span>✦ Free shipping on orders over $75</span><span>✦ 30-day returns</span>
+        </div>
+    </div>
+
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <button class="icon-btn menu-toggle" onclick="toggleMenu()"><svg width="22" height="22" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M3 6h18M3 12h18M3 18h18" />
+                </svg></button>
+            <nav class="nav" id="nav">
+                <a href="shop.html">Women</a><a href="shop.html">Men</a>
+                <a href="shop.html">Accessories</a><a href="shop.html">Home</a>
+                <a href="shop.html" class="nav-accent">Sale</a>
+            </nav>
+            <a href="index.html" class="logo">LUMEN</a>
+            <div class="header-actions">
+                <button class="icon-btn" onclick="toggleSearch()"><svg width="20" height="20" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="1.5">
+                        <circle cx="11" cy="11" r="7" />
+                        <path d="m20 20-3.5-3.5" />
+                    </svg></button>
+                <button class="icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.5">
+                        <circle cx="12" cy="8" r="4" />
+                        <path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8" />
+                    </svg></button>
+                <button class="icon-btn cart-btn" onclick="toggleCart()">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.5">
+                        <path d="M6 7h12l-1.5 12a2 2 0 0 1-2 1.8H9.5A2 2 0 0 1 7.5 19L6 7Z" />
+                        <path d="M9 7V5a3 3 0 0 1 6 0v2" />
+                    </svg>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </div>
+        </div>
+        <div class="search-bar" id="searchBar">
+            <div class="container"><input placeholder="Search…" /><button onclick="toggleSearch()"
+                    class="link-btn">Close</button></div>
+        </div>
+    </header>
+
+    <section class="container">
+        <div class="pdp" id="pdp">
+            <div class="pdp-gallery">
+                <div class="pdp-thumbs">
+                    <button class="active"></button><button></button><button></button><button></button>
+                </div>
+                <div class="pdp-main" id="pdpMain"></div>
+            </div>
+            <div class="pdp-info">
+                <div class="crumbs"><a href="index.html">Home</a> / <a href="shop.html">Shop</a> / <span
+                        id="pdpCat">Category</span></div>
+                <h1 id="pdpTitle">Product</h1>
+                <div class="pdp-price" id="pdpPrice">$0</div>
+                <p class="pdp-desc">Cut from milled Italian wool and finished by hand in our Portuguese atelier. Relaxed
+                    silhouette with a soft interior lining, horn buttons, and deep welt pockets. Made for years of
+                    layering.</p>
+
+                <div
+                    style="font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);margin-bottom:12px">
+                    Size</div>
+                <div class="size-row">
+                    <button>XS</button><button>S</button><button
+                        class="active">M</button><button>L</button><button>XL</button>
+                </div>
+
+                <button class="btn btn-primary btn-block" id="pdpAdd" style="margin-top:20px">Add to bag</button>
+                <button class="btn btn-outline btn-block" style="margin-top:12px">♡ Save for later</button>
+
+                <div class="pdp-details">
+                    <details open>
+                        <summary>Description</summary>
+                        <p>Substantial wool-cashmere blend brushed for a soft hand. Fully lined bemberg interior.
+                            Ethically sourced, traceable materials. Dry clean only.</p>
+                    </details>
+                    <details>
+                        <summary>Materials & care</summary>
+                        <p>85% virgin wool, 15% cashmere. Made in Portugal. Wool storage bag included.</p>
+                    </details>
+                    <details>
+                        <summary>Shipping & returns</summary>
+                        <p>Free carbon-neutral shipping on orders over $75. Free returns within 30 days.</p>
+                    </details>
+                    <details>
+                        <summary>Size guide</summary>
+                        <p>Runs true to size. Model is 5'10" wearing size M. Contact us for tailored advice.</p>
+                    </details>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="logo logo-lg">LUMEN</div>
+                    <p>Modern essentials for everyday living.</p>
+                </div>
+                <div class="footer-cols">
+                    <div>
+                        <h4>Shop</h4><a href="shop.html">Women</a><a href="shop.html">Men</a>
+                    </div>
+                    <div>
+                        <h4>Help</h4><a href="#">Shipping</a><a href="#">Returns</a>
+                    </div>
+                    <div>
+                        <h4>Company</h4><a href="#">About</a><a href="#">Journal</a>
+                    </div>
+                    <div>
+                        <h4>Follow</h4><a href="#">Instagram</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom"><span>© 2026 LUMEN Studio</span><span>Privacy · Terms</span></div>
+        </div>
+    </footer>
+
+    <div class="drawer-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+    <aside class="drawer" id="cartDrawer">
+        <header class="drawer-head">
+            <h3>Your bag</h3><button class="icon-btn" onclick="toggleCart()"><svg width="20" height="20"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M6 6l12 12M18 6L6 18" />
+                </svg></button>
+        </header>
+        <div class="drawer-body" id="cartItems"></div>
+        <footer class="drawer-foot">
+            <div class="cart-sub"><span>Subtotal</span><strong id="cartSubtotal">$0.00</strong></div>
+            <a href="cart.html" class="btn btn-primary btn-block">Checkout</a>
+        </footer>
+    </aside>
+
+    <div class="toast" id="toast"></div>
+    <script src="script.js"></script>
+</body>
+
+</html>

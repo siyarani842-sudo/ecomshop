@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LUMEN — Modern Essentials for Everyday Living</title>
+    <meta name="description"
+        content="LUMEN is a modern lifestyle store curating premium apparel, accessories and home goods designed to last." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+    <!-- Announcement bar -->
+    <div class="announce">
+        <div class="announce-track">
+            <span>✦ Free shipping on orders over $75</span>
+            <span>✦ 30-day returns, no questions asked</span>
+            <span>✦ New Autumn Collection — now live</span>
+            <span>✦ Members get early access — join today</span>
+            <span>✦ Free shipping on orders over $75</span>
+            <span>✦ 30-day returns, no questions asked</span>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <button class="icon-btn menu-toggle" aria-label="Menu" onclick="toggleMenu()">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M3 6h18M3 12h18M3 18h18" />
+                </svg>
+            </button>
+            <nav class="nav" id="nav">
+                <a href="shop.html">Women</a>
+                <a href="shop.html">Men</a>
+                <a href="shop.html">Accessories</a>
+                <a href="shop.html">Home</a>
+                <a href="shop.html" class="nav-accent">Sale</a>
+            </nav>
+            <a href="index.html" class="logo">LUMEN</a>
+            <div class="header-actions">
+                <button class="icon-btn" aria-label="Search" onclick="toggleSearch()">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.5">
+                        <circle cx="11" cy="11" r="7" />
+                        <path d="m20 20-3.5-3.5" />
+                    </svg>
+                </button>
+                <button class="icon-btn" aria-label="Account">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.5">
+                        <circle cx="12" cy="8" r="4" />
+                        <path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8" />
+                    </svg>
+                </button>
+                <button class="icon-btn cart-btn" aria-label="Cart" onclick="toggleCart()">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.5">
+                        <path d="M6 7h12l-1.5 12a2 2 0 0 1-2 1.8H9.5A2 2 0 0 1 7.5 19L6 7Z" />
+                        <path d="M9 7V5a3 3 0 0 1 6 0v2" />
+                    </svg>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </div>
+        </div>
+        <div class="search-bar" id="searchBar">
+            <div class="container">
+                <input type="text" placeholder="Search for coats, bags, boots…" />
+                <button onclick="toggleSearch()" class="link-btn">Close</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-grid">
+            <div class="hero-copy">
+                <span class="eyebrow">Autumn / Winter 2026</span>
+                <h1 class="display">Softly<br />tailored.<br /><em>Boldly worn.</em></h1>
+                <p class="lede">A study in warm neutrals, honest materials, and pieces built to outlast the season.
+                    Discover the new collection.</p>
+                <div class="cta-row">
+                    <a href="shop.html" class="btn btn-primary">Shop the collection</a>
+                    <a href="#story" class="btn btn-ghost">Our story →</a>
+                </div>
+                <div class="hero-meta">
+                    <div><strong>240+</strong><span>New arrivals</span></div>
+                    <div><strong>4.9★</strong><span>12k reviews</span></div>
+                    <div><strong>Free</strong><span>Shipping $75+</span></div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-photo"></div>
+                <div class="hero-tag">
+                    <span class="dot"></span>
+                    Camel Wool Coat — <strong>$389</strong>
+                    <a href="product.html" class="tag-link">View →</a>
+                </div>
+                <div class="hero-badge">
+                    <div class="badge-num">01</div>
+                    <div>New<br />Season</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee">
+        <div class="marquee-track">
+            <span>Considered Design</span><span>✦</span>
+            <span>Small Batch</span><span>✦</span>
+            <span>Natural Fibers</span><span>✦</span>
+            <span>Ethically Made</span><span>✦</span>
+            <span>Free Returns</span><span>✦</span>
+            <span>Considered Design</span><span>✦</span>
+            <span>Small Batch</span><span>✦</span>
+            <span>Natural Fibers</span><span>✦</span>
+            <span>Ethically Made</span><span>✦</span>
+            <span>Free Returns</span><span>✦</span>
+        </div>
+    </div>
+
+    <!-- Categories -->
+    <section class="section">
+        <div class="container">
+            <div class="section-head">
+                <div>
+                    <span class="eyebrow">Shop by category</span>
+                    <h2 class="h2">Curated edits.</h2>
+                </div>
+                <a href="shop.html" class="link-btn">View all →</a>
+            </div>
+            <div class="cat-grid">
+                <a href="shop.html" class="cat cat-lg">
+                    <div class="cat-img cat-women"></div>
+                    <div class="cat-label"><span>01 —</span>
+                        <h3>Women</h3><em>128 pieces</em>
+                    </div>
+                </a>
+                <a href="shop.html" class="cat">
+                    <div class="cat-img cat-men"></div>
+                    <div class="cat-label"><span>02 —</span>
+                        <h3>Men</h3><em>94 pieces</em>
+                    </div>
+                </a>
+                <a href="shop.html" class="cat">
+                    <div class="cat-img cat-acc"></div>
+                    <div class="cat-label"><span>03 —</span>
+                        <h3>Accessories</h3><em>52 pieces</em>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured products -->
+    <section class="section section-alt">
+        <div class="container">
+            <div class="section-head">
+                <div>
+                    <span class="eyebrow">Best sellers</span>
+                    <h2 class="h2">Loved by everyone.</h2>
+                </div>
+                <div class="filter-tabs">
+                    <button class="tab active" data-filter="all">All</button>
+                    <button class="tab" data-filter="apparel">Apparel</button>
+                    <button class="tab" data-filter="bags">Bags</button>
+                    <button class="tab" data-filter="shoes">Shoes</button>
+                </div>
+            </div>
+            <div class="product-grid" id="productGrid"></div>
+        </div>
+    </section>
+
+    <!-- Editorial split -->
+    <section class="section" id="story">
+        <div class="container split">
+            <div class="split-visual split-photo"></div>
+            <div class="split-copy">
+                <span class="eyebrow">The house of LUMEN</span>
+                <h2 class="h2">Made slowly.<br />Worn forever.</h2>
+                <p>We work with a small circle of family-run ateliers across Portugal, Japan, and Italy. Every piece is
+                    cut, sewn, and finished in limited runs — because good clothes deserve time.</p>
+                <ul class="feature-list">
+                    <li><strong>Traceable materials.</strong> Every fiber, sourced and documented.</li>
+                    <li><strong>Repair, not replace.</strong> Complimentary repairs, for life.</li>
+                    <li><strong>Carbon-neutral shipping.</strong> On every order, everywhere.</li>
+                </ul>
+                <a href="#" class="btn btn-outline">Read our manifesto →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section section-dark">
+        <div class="container">
+            <span class="eyebrow eyebrow-light">Kind words</span>
+            <h2 class="h2 h2-light">From the ones who wear us.</h2>
+            <div class="testimonial-grid">
+                <figure class="testimonial">
+                    <blockquote>“The coat is a genuine work of art. Three winters in and it still looks brand new.”
+                    </blockquote>
+                    <figcaption>— Amelia R., Copenhagen</figcaption>
+                </figure>
+                <figure class="testimonial">
+                    <blockquote>“Finally a menswear brand that respects craft. The wool trousers drape like nothing I
+                        own.”</blockquote>
+                    <figcaption>— Julien P., Paris</figcaption>
+                </figure>
+                <figure class="testimonial">
+                    <blockquote>“Beautiful packaging, beautiful clothes, honest people. I keep coming back.”
+                    </blockquote>
+                    <figcaption>— Sana K., Tokyo</figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="section newsletter">
+        <div class="container newsletter-inner">
+            <div>
+                <span class="eyebrow">The dispatch</span>
+                <h2 class="h2">Get 10% off your first order.</h2>
+                <p>Slow letters, once a month. New arrivals, essays, and members-only offers.</p>
+            </div>
+            <form class="news-form" onsubmit="subscribe(event)">
+                <input type="email" required placeholder="your@email.com" />
+                <button type="submit" class="btn btn-primary">Subscribe</button>
+                <p class="news-status" id="newsStatus"></p>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="logo logo-lg">LUMEN</div>
+                    <p>Modern essentials for everyday living. Made slowly, worn forever.</p>
+                </div>
+                <div class="footer-cols">
+                    <div>
+                        <h4>Shop</h4>
+                        <a href="shop.html">Women</a>
+                        <a href="shop.html">Men</a>
+                        <a href="shop.html">Accessories</a>
+                        <a href="shop.html">Gift Cards</a>
+                    </div>
+                    <div>
+                        <h4>Help</h4>
+                        <a href="#">Shipping</a>
+                        <a href="#">Returns</a>
+                        <a href="#">Size Guide</a>
+                        <a href="#">Contact</a>
+                    </div>
+                    <div>
+                        <h4>Company</h4>
+                        <a href="#">About</a>
+                        <a href="#">Journal</a>
+                        <a href="#">Sustainability</a>
+                        <a href="#">Careers</a>
+                    </div>
+                    <div>
+                        <h4>Follow</h4>
+                        <a href="#">Instagram</a>
+                        <a href="#">Pinterest</a>
+                        <a href="#">TikTok</a>
+                        <a href="#">YouTube</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 LUMEN Studio. All rights reserved.</span>
+                <span>Privacy · Terms · Cookies</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart drawer -->
+    <div class="drawer-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+    <aside class="drawer" id="cartDrawer" aria-hidden="true">
+        <header class="drawer-head">
+            <h3>Your bag</h3>
+            <button class="icon-btn" onclick="toggleCart()" aria-label="Close">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M6 6l12 12M18 6L6 18" />
+                </svg>
+            </button>
+        </header>
+        <div class="drawer-body" id="cartItems"></div>
+        <footer class="drawer-foot">
+            <div class="cart-sub"><span>Subtotal</span><strong id="cartSubtotal">$0.00</strong></div>
+            <p class="muted small">Shipping and taxes calculated at checkout.</p>
+            <a href="cart.html" class="btn btn-primary btn-block">Checkout</a>
+        </footer>
+    </aside>
+
+    <!-- Toast -->
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

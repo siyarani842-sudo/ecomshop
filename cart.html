@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Your Bag — LUMEN</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+    <div class="announce">
+        <div class="announce-track">
+            <span>✦ Free shipping on orders over $75</span><span>✦ 30-day returns</span>
+            <span>✦ Free shipping on orders over $75</span><span>✦ 30-day returns</span>
+        </div>
+    </div>
+
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <button class="icon-btn menu-toggle" onclick="toggleMenu()"><svg width="22" height="22" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M3 6h18M3 12h18M3 18h18" />
+                </svg></button>
+            <nav class="nav" id="nav">
+                <a href="shop.html">Women</a><a href="shop.html">Men</a>
+                <a href="shop.html">Accessories</a><a href="shop.html">Home</a>
+                <a href="shop.html" class="nav-accent">Sale</a>
+            </nav>
+            <a href="index.html" class="logo">LUMEN</a>
+            <div class="header-actions">
+                <button class="icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.5">
+                        <circle cx="11" cy="11" r="7" />
+                        <path d="m20 20-3.5-3.5" />
+                    </svg></button>
+                <button class="icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.5">
+                        <circle cx="12" cy="8" r="4" />
+                        <path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8" />
+                    </svg></button>
+                <button class="icon-btn cart-btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.5">
+                        <path d="M6 7h12l-1.5 12a2 2 0 0 1-2 1.8H9.5A2 2 0 0 1 7.5 19L6 7Z" />
+                        <path d="M9 7V5a3 3 0 0 1 6 0v2" />
+                    </svg>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-head">
+        <div class="container">
+            <div class="crumbs"><a href="index.html">Home</a> / Bag</div>
+            <h1>Your bag</h1>
+            <p>Review your pieces before checkout.</p>
+        </div>
+    </section>
+
+    <section class="container">
+        <div class="cart-page">
+            <div class="cart-list" id="cartPageList"></div>
+            <aside class="summary">
+                <h3>Order summary</h3>
+                <div class="row"><span>Subtotal</span><span id="sumSub">$0.00</span></div>
+                <div class="row"><span>Shipping</span><span id="sumShip">Free</span></div>
+                <div class="row"><span>Estimated tax</span><span>Calculated at checkout</span></div>
+                <div class="row total"><span>Total</span><span id="sumTotal">$0.00</span></div>
+                <a href="#" class="btn btn-primary btn-block" style="margin-top:24px">Proceed to checkout</a>
+                <a href="shop.html" class="btn btn-ghost btn-block" style="margin-top:8px">Continue shopping</a>
+                <p class="muted small" style="margin-top:20px">Secure checkout · Free returns · Carbon-neutral shipping
+                </p>
+            </aside>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="logo logo-lg">LUMEN</div>
+                    <p>Modern essentials for everyday living.</p>
+                </div>
+                <div class="footer-cols">
+                    <div>
+                        <h4>Shop</h4><a href="shop.html">Women</a><a href="shop.html">Men</a>
+                    </div>
+                    <div>
+                        <h4>Help</h4><a href="#">Shipping</a><a href="#">Returns</a>
+                    </div>
+                    <div>
+                        <h4>Company</h4><a href="#">About</a><a href="#">Journal</a>
+                    </div>
+                    <div>
+                        <h4>Follow</h4><a href="#">Instagram</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom"><span>© 2026 LUMEN Studio</span><span>Privacy · Terms</span></div>
+        </div>
+    </footer>
+
+    <div class="toast" id="toast"></div>
+    <script src="script.js"></script>
+</body>
+
+</html>
